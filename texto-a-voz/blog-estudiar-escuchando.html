@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cómo estudiar escuchando: la técnica que usan los opositores más eficientes | TextoAVoz</title>
+<meta name="description" content="Aprende cómo convertir tus apuntes en audiolibros y repasar mientras haces otras cosas. La técnica de estudio auditivo que está transformando la forma de preparar exámenes y oposiciones.">
+<meta name="keywords" content="estudiar escuchando, audiolibros apuntes, texto a voz estudiar, repasar oyendo, técnicas estudio auditivo, oposiciones audio">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://textoaudioo.netlify.app/blog-estudiar-escuchando.html">
+<meta property="og:title" content="Cómo estudiar escuchando: la técnica que usan los opositores más eficientes">
+<meta property="og:description" content="Convierte tus apuntes en audiolibros y repasa mientras haces otras cosas.">
+<meta property="og:url" content="https://textoaudioo.netlify.app/blog-estudiar-escuchando.html">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Cómo estudiar escuchando: la técnica que usan los opositores más eficientes","author":{"@type":"Organization","name":"TextoAVoz"},"publisher":{"@type":"Organization","name":"TextoAVoz","url":"https://textoaudioo.netlify.app"},"datePublished":"2026-03-01","inLanguage":"es"}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06060a;--surface:#0f0f18;--surface2:#161620;--border:#222235;--accent:#7c3aed;--accent2:#06b6d4;--text:#eeeef5;--muted:#70708a;--active:#a855f7;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:'Bricolage Grotesque',sans-serif;overflow-x:hidden;}
+body::before{content:'';position:fixed;top:-20%;right:-10%;width:50vw;height:50vw;background:radial-gradient(ellipse,rgba(6,182,212,0.06) 0%,transparent 70%);pointer-events:none;z-index:0;}
+
+/* Reading progress bar */
+#readingProgress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:200;transition:width 0.1s linear;}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;background:rgba(6,6,10,0.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.05);}
+.nav-logo{font-weight:800;font-size:1.1rem;background:linear-gradient(135deg,#eeeef5,var(--active));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-decoration:none;}
+.nav-links{display:flex;align-items:center;gap:2rem;}
+.nav-links a{font-size:0.85rem;color:var(--muted);text-decoration:none;transition:color 0.2s;}
+.nav-links a:hover{color:var(--text);}
+.nav-cta{background:linear-gradient(135deg,var(--accent),var(--active));color:#fff !important;padding:0.5rem 1.2rem;border-radius:999px;font-weight:700 !important;}
+
+.article-wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:8rem 2rem 5rem;}
+
+.back-link{display:inline-flex;align-items:center;gap:0.4rem;font-family:'DM Mono',monospace;font-size:0.65rem;color:var(--muted);text-decoration:none;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:2rem;transition:color 0.2s;}
+.back-link:hover{color:var(--accent2);}
+.art-tag{display:inline-block;background:rgba(110,231,183,0.1);border:1px solid rgba(110,231,183,0.25);border-radius:999px;padding:0.25rem 0.8rem;font-family:'DM Mono',monospace;font-size:0.62rem;color:#6ee7b7;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1rem;}
+.art-title{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;line-height:1.15;margin-bottom:1.2rem;letter-spacing:-0.01em;}
+.art-meta{font-family:'DM Mono',monospace;font-size:0.65rem;color:var(--muted);letter-spacing:0.1em;margin-bottom:1.5rem;display:flex;gap:1.5rem;flex-wrap:wrap;}
+.art-intro{font-size:1.1rem;color:#b0b0c8;line-height:1.75;margin-bottom:2rem;border-left:3px solid var(--active);padding-left:1.2rem;}
+
+/* Listen button */
+.listen-bar{background:linear-gradient(135deg,rgba(124,58,237,0.12),rgba(6,182,212,0.08));border:1px solid rgba(168,85,247,0.25);border-radius:1rem;padding:1rem 1.4rem;margin-bottom:2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.listen-bar p{font-size:0.85rem;color:var(--muted);}
+.listen-bar strong{color:var(--text);display:block;font-size:0.9rem;margin-bottom:0.2rem;}
+.btn-listen{display:inline-flex;align-items:center;gap:0.5rem;background:linear-gradient(135deg,var(--accent),var(--active));color:#fff;padding:0.65rem 1.3rem;border-radius:999px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:0.85rem;text-decoration:none;transition:all 0.2s;border:none;cursor:pointer;white-space:nowrap;}
+.btn-listen:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(124,58,237,0.4);}
+
+.art-body{font-family:'Lora',serif;font-size:1rem;line-height:1.85;color:#c8c8da;}
+.art-body h2{font-family:'Bricolage Grotesque',sans-serif;font-size:1.4rem;font-weight:800;color:var(--text);margin:2.5rem 0 1rem;line-height:1.2;}
+.art-body h3{font-family:'Bricolage Grotesque',sans-serif;font-size:1.1rem;font-weight:700;color:var(--text);margin:2rem 0 0.8rem;}
+.art-body p{margin-bottom:1.2rem;}
+.art-body strong{color:var(--text);font-weight:600;}
+.art-body em{font-style:italic;color:#d8d8ea;}
+.art-body ul,.art-body ol{padding-left:1.5rem;margin-bottom:1.2rem;}
+.art-body li{margin-bottom:0.5rem;}
+.art-body a{color:var(--accent2);text-decoration:underline;}
+
+.highlight-box{background:rgba(168,85,247,0.08);border:1px solid rgba(168,85,247,0.25);border-radius:1rem;padding:1.5rem 1.8rem;margin:2rem 0;font-family:'Bricolage Grotesque',sans-serif;}
+.highlight-box strong{display:block;font-size:0.9rem;color:var(--active);margin-bottom:0.5rem;font-family:'DM Mono',monospace;letter-spacing:0.1em;text-transform:uppercase;}
+.highlight-box p{font-size:0.9rem;color:#b0b0c8;margin:0;line-height:1.7;font-family:'Bricolage Grotesque',sans-serif;}
+.tip-box{background:rgba(6,182,212,0.08);border:1px solid rgba(6,182,212,0.2);border-radius:1rem;padding:1.2rem 1.5rem;margin:1.5rem 0;}
+.tip-box p{font-size:0.88rem;color:#a0d8e8;margin:0;line-height:1.65;font-family:'Bricolage Grotesque',sans-serif;}
+.tip-box p::before{content:'💡 ';}
+
+.inline-cta{background:linear-gradient(135deg,rgba(124,58,237,0.15),rgba(6,182,212,0.08));border:1px solid rgba(168,85,247,0.3);border-radius:1.2rem;padding:2rem;text-align:center;margin:2.5rem 0;font-family:'Bricolage Grotesque',sans-serif;}
+.inline-cta h3{font-size:1.1rem;font-weight:800;margin-bottom:0.5rem;}
+.inline-cta p{font-size:0.85rem;color:var(--muted);margin-bottom:1.2rem;}
+.inline-cta a{display:inline-flex;align-items:center;gap:0.5rem;background:linear-gradient(135deg,var(--accent),var(--active));color:#fff;padding:0.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:0.9rem;text-decoration:none;transition:opacity 0.2s;}
+.inline-cta a:hover{opacity:0.85;}
+
+/* Share section */
+.share-section{margin:2.5rem 0;padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:1.2rem;}
+.share-title{font-family:'DM Mono',monospace;font-size:0.65rem;color:var(--muted);letter-spacing:0.2em;text-transform:uppercase;margin-bottom:0.8rem;display:block;}
+.share-row{display:flex;gap:0.6rem;flex-wrap:wrap;}
+.share-btn{display:inline-flex;align-items:center;gap:0.4rem;padding:0.55rem 1rem;border-radius:0.7rem;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-family:'Bricolage Grotesque',sans-serif;font-size:0.78rem;font-weight:600;cursor:pointer;transition:all 0.2s;text-decoration:none;}
+.share-btn:hover{transform:translateY(-2px);}
+.share-btn.whatsapp:hover{border-color:#25d366;color:#25d366;}
+.share-btn.twitter:hover{border-color:#1da1f2;color:#1da1f2;}
+.share-btn.copy:hover{border-color:var(--accent2);color:var(--accent2);}
+.share-btn.copied{border-color:#6ee7b7 !important;color:#6ee7b7 !important;}
+
+/* Comments */
+.comments-section{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);}
+.comments-section h2{font-size:1.2rem;font-weight:800;margin-bottom:0.4rem;}
+.comments-count{font-family:'DM Mono',monospace;font-size:0.65rem;color:var(--muted);letter-spacing:0.12em;margin-bottom:1.5rem;display:block;}
+.comment-form{background:var(--surface);border:1px solid var(--border);border-radius:1.2rem;padding:1.4rem;margin-bottom:1.5rem;}
+.comment-form input,.comment-form textarea{width:100%;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:0.6rem;color:var(--text);font-family:'Bricolage Grotesque',sans-serif;font-size:0.88rem;padding:0.7rem 1rem;outline:none;transition:border-color 0.2s;margin-bottom:0.8rem;}
+.comment-form input:focus,.comment-form textarea:focus{border-color:var(--accent);}
+.comment-form textarea{min-height:80px;resize:vertical;}
+.comment-form input::placeholder,.comment-form textarea::placeholder{color:var(--muted);}
+.btn-comment{background:linear-gradient(135deg,var(--accent),var(--active));color:#fff;border:none;border-radius:0.7rem;padding:0.7rem 1.4rem;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:0.88rem;cursor:pointer;transition:all 0.2s;display:inline-flex;align-items:center;gap:0.4rem;}
+.btn-comment:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(124,58,237,0.35);}
+.btn-comment:disabled{opacity:0.5;cursor:not-allowed;transform:none;box-shadow:none;}
+.comment-msg{font-family:'DM Mono',monospace;font-size:0.68rem;margin-top:0.6rem;min-height:1rem;letter-spacing:0.08em;}
+.comment-msg.ok{color:#6ee7b7;}.comment-msg.err{color:#f87171;}
+.comments-list{display:flex;flex-direction:column;gap:1rem;}
+.comment-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.1rem 1.3rem;}
+.comment-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;gap:0.5rem;flex-wrap:wrap;}
+.comment-author{font-weight:700;font-size:0.88rem;}
+.comment-date{font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);letter-spacing:0.08em;}
+.comment-text{font-size:0.85rem;color:#b0b0c0;line-height:1.65;}
+.comments-empty{font-family:'DM Mono',monospace;font-size:0.7rem;color:var(--muted);text-align:center;padding:1.5rem;letter-spacing:0.1em;}
+.comments-loading{font-family:'DM Mono',monospace;font-size:0.7rem;color:var(--muted);text-align:center;padding:1rem;}
+
+/* Related */
+.related{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);}
+.related h2{font-size:1.1rem;font-weight:800;margin-bottom:1.2rem;}
+.related-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.related-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.2rem;text-decoration:none;transition:border-color 0.2s;}
+.related-card:hover{border-color:var(--accent);}
+.related-card h3{font-size:0.88rem;font-weight:700;color:var(--text);margin-bottom:0.4rem;line-height:1.3;}
+.related-card span{font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);}
+
+footer{background:var(--surface);border-top:1px solid var(--border);padding:2rem;text-align:center;font-family:'DM Mono',monospace;font-size:0.65rem;color:var(--muted);letter-spacing:0.1em;}
+footer a{color:var(--muted);text-decoration:underline;margin:0 0.5rem;}
+footer a:hover{color:var(--accent2);}
+@media(max-width:640px){.related-grid{grid-template-columns:1fr;}.nav-links{display:none;}.art-meta{flex-direction:column;gap:0.4rem;}.listen-bar{flex-direction:column;align-items:flex-start;}}
+</style>
+</head>
+<body>
+
+<div id="readingProgress"></div>
+
+<nav>
+  <a href="landing.html" class="nav-logo">TextoAVoz</a>
+  <div class="nav-links">
+    <a href="landing.html">Inicio</a>
+    <a href="blog.html">Blog</a>
+    <a href="app.html" class="nav-cta">Usar gratis →</a>
+  </div>
+</nav>
+
+<article class="article-wrap">
+  <a href="blog.html" class="back-link">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Volver al blog
+  </a>
+
+  <div class="art-tag">Estudio</div>
+  <h1 class="art-title">Cómo estudiar escuchando: la técnica que usan los opositores más eficientes</h1>
+  <div class="art-meta">
+    <span>📅 1 DE MARZO DE 2026</span>
+    <span>⏱ 5 MIN DE LECTURA</span>
+    <span>✍️ TEXTOAVOZ</span>
+  </div>
+
+  <!-- Listen bar -->
+  <div class="listen-bar">
+    <div>
+      <strong>🎧 Escucha este artículo</strong>
+      <p>Manda el texto al convertidor y escúchalo mientras haces otras cosas.</p>
+    </div>
+    <button class="btn-listen" id="listenArticleBtn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Escuchar artículo
+    </button>
+  </div>
+
+  <p class="art-intro">
+    ¿Y si pudieras repasar temas de examen mientras desayunas, vas al gimnasio o limpias tu casa? No es ciencia ficción. Es lo que hacen miles de estudiantes y opositores cada día con el estudio auditivo. En este artículo te explicamos exactamente cómo hacerlo.
+  </p>
+
+  <div class="art-body" id="articleBody">
+    <h2>¿Qué es el estudio auditivo?</h2>
+    <p>El estudio auditivo consiste en escuchar el contenido de tus apuntes o temarios en lugar de leerlos visualmente. En lugar de sentarte frente a un libro o pantalla, conviertes el texto a voz y lo escuchas como si fuera un podcast o audiolibro.</p>
+    <p>La técnica no es nueva. Los estudiantes de idiomas la llevan usando décadas, y los invidentes tienen acceso a tecnologías de lectura de texto desde los años 80. Lo que sí es nuevo es que hoy cualquiera puede hacerlo gratis, desde el navegador y en segundos.</p>
+
+    <div class="highlight-box">
+      <strong>Dato clave</strong>
+      <p>Un adulto medio puede escuchar unas 150-160 palabras por minuto a velocidad normal, pero puede entrenar su oído para comprender cómodamente hasta 250-300 palabras por minuto. Eso significa que puedes repasar el mismo contenido en la mitad de tiempo.</p>
+    </div>
+
+    <h2>¿Para quién funciona mejor?</h2>
+    <p>El estudio auditivo no reemplaza a todos los tipos de aprendizaje, pero funciona especialmente bien para:</p>
+    <ul>
+      <li><strong>Opositores</strong> con temarios de cientos de páginas que necesitan repasar muchas veces</li>
+      <li><strong>Universitarios</strong> que quieren aprovechar los desplazamientos en metro, autobús o a pie</li>
+      <li><strong>Profesionales</strong> que necesitan mantenerse al día con artículos e informes pero tienen poco tiempo</li>
+      <li><strong>Personas con dislexia</strong> o dificultades de lectura visual que procesan mejor la información auditiva</li>
+    </ul>
+
+    <h2>Cómo preparar tus apuntes para escucharlos</h2>
+    <h3>1. Limpia el texto antes de convertirlo</h3>
+    <p>Los esquemas, tablas y listas con muchos símbolos no suenan bien en voz alta. Si tu PDF tiene mucho formato visual, simplifica la estructura antes de convertirlo. TextoAVoz incluye un modo de limpieza automática para PDFs.</p>
+
+    <div class="tip-box">
+      <p>Para temas con mucha estructura, escribe frases de transición entre secciones: "Artículo tres. El funcionario deberá…" suena mucho mejor que "3. El funcionario deberá…"</p>
+    </div>
+
+    <h3>2. Divide por temas o bloques</h3>
+    <p>En lugar de convertir 50 páginas de golpe, divide el temario en bloques de 10-15 minutos de audio. Así puedes hacer sesiones de repaso cortas y concretas en cualquier momento del día.</p>
+
+    <h3>3. Ajusta la velocidad progresivamente</h3>
+    <p>Empieza a velocidad normal (1.0×) hasta que te acostumbres al contenido. Una vez que conoces el tema, sube a 1.3× o 1.5×. Para repasos rápidos de material ya conocido, 1.8× o 2× es perfectamente comprensible con práctica.</p>
+
+    <div class="inline-cta">
+      <h3>Pruébalo ahora con tus apuntes</h3>
+      <p>Sube tu PDF, Word o pega el texto de tu temario y escúchalo al instante. Gratis, sin registro.</p>
+      <a href="app.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Convertir mis apuntes a audio</a>
+    </div>
+
+    <h2>La rutina de estudio auditivo que funciona</h2>
+    <ol>
+      <li><strong>Primera lectura visual</strong> — Lee el tema una vez de forma normal para entenderlo y hacer esquemas.</li>
+      <li><strong>Conversión a audio</strong> — Convierte el resumen o el tema completo a voz con TextoAVoz.</li>
+      <li><strong>Repaso auditivo activo</strong> — Escucha el audio durante actividades físicas o rutinarias: desayuno, ducha, gym, paseo.</li>
+      <li><strong>Repaso auditivo a alta velocidad</strong> — Una vez conoces el tema, escúchalo a 1.5-2× para afianzarlo rápidamente.</li>
+    </ol>
+
+    <h2>¿Cuánto tiempo puedes recuperar?</h2>
+    <p>Si tienes disponibles al día desplazamientos (30 min), ejercicio (45 min) y tareas del hogar (20 min), son <strong>95 minutos diarios</strong> de repaso que antes no existían. A lo largo de una semana de preparación intensa, son más de 11 horas extra sin sacrificar ni un minuto de descanso.</p>
+
+    <div class="highlight-box">
+      <strong>Consejo pro</strong>
+      <p>Usa los auriculares inalámbricos durante el estudio auditivo. La sensación de tener la voz directamente en el oído mejora la concentración y reduce las distracciones del entorno.</p>
+    </div>
+
+    <h2>Limitaciones que debes conocer</h2>
+    <p>El estudio auditivo es poderoso, pero no es mágico. No funciona bien para matemáticas y fórmulas, mapas conceptuales o la primera comprensión de conceptos nuevos. La clave es usar el audio para <em>repasar</em> lo que ya has entendido, no para aprender por primera vez.</p>
+  </div>
+
+  <!-- Share -->
+  <div class="share-section">
+    <span class="share-title">Comparte este artículo</span>
+    <div class="share-row">
+      <a class="share-btn whatsapp" id="shareWhatsapp" href="#" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.121 1.527 5.849L.057 24l6.304-1.654A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.001-1.368l-.358-.213-3.722.976.994-3.632-.234-.373A9.818 9.818 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+        WhatsApp
+      </a>
+      <a class="share-btn twitter" id="shareTwitter" href="#" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        Twitter / X
+      </a>
+      <button class="share-btn copy" id="shareCopy">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+        Copiar enlace
+      </button>
+    </div>
+  </div>
+
+  <!-- Comments -->
+  <div class="comments-section">
+    <h2>Comentarios</h2>
+    <span class="comments-count" id="commentsCount">Cargando comentarios…</span>
+
+    <div class="comment-form">
+      <input type="text" id="commentName" placeholder="Tu nombre" maxlength="40">
+      <textarea id="commentText" placeholder="¿Qué te ha parecido el artículo? ¿Tienes alguna pregunta o consejo?" maxlength="500"></textarea>
+      <button class="btn-comment" id="submitComment">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+        Publicar comentario
+      </button>
+      <p class="comment-msg" id="commentMsg"></p>
+    </div>
+
+    <div class="comments-list" id="commentsList">
+      <p class="comments-loading">Cargando comentarios…</p>
+    </div>
+  </div>
+
+  <!-- Related -->
+  <div class="related">
+    <h2>También te puede interesar</h2>
+    <div class="related-grid">
+      <a href="blog-tts-opositores.html" class="related-card">
+        <h3>Texto a voz para opositores: cómo repasar 300 páginas sin abrir un libro</h3>
+        <span>⏱ 6 MIN · ESTUDIO</span>
+      </a>
+      <a href="blog-productividad-audio.html" class="related-card">
+        <h3>El hack de productividad que nadie te ha contado: convierte artículos en podcasts</h3>
+        <span>⏱ 5 MIN · PRODUCTIVIDAD</span>
+      </a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <a href="landing.html">Inicio</a>
+  <a href="blog.html">Blog</a>
+  <a href="app.html">App</a>
+  <a href="privacidad.html">Privacidad</a>
+  &nbsp;·&nbsp; © 2026 TextoAVoz
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const ARTICLE_SLUG = 'estudiar-escuchando';
+const ARTICLE_URL = 'https://textoaudioo.netlify.app/blog-estudiar-escuchando.html';
+const ARTICLE_TITLE = 'Cómo estudiar escuchando: la técnica que usan los opositores más eficientes';
+
+// Reading progress bar
+const progress = document.getElementById('readingProgress');
+window.addEventListener('scroll', () => {
+  const body = document.body, html = document.documentElement;
+  const total = Math.max(body.scrollHeight, html.scrollHeight) - window.innerHeight;
+  progress.style.width = Math.min(100, (window.scrollY / total) * 100) + '%';
+});
+
+// Share
+const shareText = `${ARTICLE_TITLE} — TextoAVoz`;
+document.getElementById('shareWhatsapp').href = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText + '\n' + ARTICLE_URL)}`;
+document.getElementById('shareTwitter').href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(ARTICLE_URL)}`;
+document.getElementById('shareCopy').onclick = () => {
+  navigator.clipboard.writeText(ARTICLE_URL).then(() => {
+    const btn = document.getElementById('shareCopy');
+    btn.classList.add('copied');
+    btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> ¡Copiado!';
+    setTimeout(() => { btn.classList.remove('copied'); btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar enlace'; }, 2500);
+  });
+};
+
+// Listen article — send text to app
+document.getElementById('listenArticleBtn').onclick = () => {
+  const articleText = document.getElementById('articleBody').innerText.trim();
+  const truncated = articleText.slice(0, 5000);
+  localStorage.setItem('textoavoz_listen_text', truncated);
+  window.location.href = 'app.html?listen=1';
+};
+
+// Supabase comments
+const SUPA_URL = 'https://kbhxxhdhcpvemnacqylw.supabase.co';
+const SUPA_KEY = 'sb_publishable_HDYVwZScodzSQ1ID_GS-3w_-AiZFubM';
+const supa = supabase.createClient(SUPA_URL, SUPA_KEY);
+
+function escHtml(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function formatDate(iso){ return new Date(iso).toLocaleDateString('es-ES',{day:'2-digit',month:'short',year:'numeric'}); }
+
+async function loadComments(){
+  const { data, error } = await supa.from('comments').select('*').eq('article_slug', ARTICLE_SLUG).order('created_at', { ascending: false });
+  const list = document.getElementById('commentsList');
+  const count = document.getElementById('commentsCount');
+  if(error || !data){ list.innerHTML = '<p class="comments-empty">No se pudieron cargar los comentarios.</p>'; count.textContent = ''; return; }
+  count.textContent = data.length === 0 ? 'Sé el primero en comentar' : `${data.length} comentario${data.length === 1 ? '' : 's'}`;
+  if(!data.length){ list.innerHTML = '<p class="comments-empty">Todavía no hay comentarios. ¡Sé el primero! 👇</p>'; return; }
+  list.innerHTML = data.map(c => `
+    <div class="comment-card">
+      <div class="comment-top">
+        <span class="comment-author">${escHtml(c.nombre)}</span>
+        <span class="comment-date">${formatDate(c.created_at)}</span>
+      </div>
+      <p class="comment-text">${escHtml(c.comentario)}</p>
+    </div>
+  `).join('');
+}
+
+function setCommentMsg(msg, type){ const el = document.getElementById('commentMsg'); el.textContent = msg; el.className = 'comment-msg ' + type; }
+
+document.getElementById('submitComment').addEventListener('click', async () => {
+  const nombre = document.getElementById('commentName').value.trim();
+  const comentario = document.getElementById('commentText').value.trim();
+  const btn = document.getElementById('submitComment');
+  if(!nombre){ setCommentMsg('Escribe tu nombre', 'err'); return; }
+  if(!comentario){ setCommentMsg('Escribe tu comentario', 'err'); return; }
+  btn.disabled = true; setCommentMsg('Publicando…', '');
+  const { error } = await supa.from('comments').insert([{ article_slug: ARTICLE_SLUG, nombre, comentario }]);
+  if(error){ setCommentMsg('Error al publicar. Inténtalo de nuevo.', 'err'); btn.disabled = false; return; }
+  setCommentMsg('¡Comentario publicado! 🎉', 'ok');
+  document.getElementById('commentName').value = '';
+  document.getElementById('commentText').value = '';
+  btn.disabled = false;
+  loadComments();
+});
+
+loadComments();
+</script>
+</body>
+</html>

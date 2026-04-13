@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad y Cookies — TextoAVoz</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Syne+Mono&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f; --surface: #12121a; --border: #2a2a3a;
+    --accent: #7c3aed; --accent2: #06b6d4; --text: #e8e8f0;
+    --muted: #6b6b80; --active: #a855f7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text); font-family: 'Syne', sans-serif;
+    min-height: 100vh; padding: 3rem 1.5rem; overflow-x: hidden;
+  }
+  body::before {
+    content: ''; position: fixed; top: -30%; left: -20%; width: 70vw; height: 70vw;
+    background: radial-gradient(ellipse, rgba(124,58,237,0.08) 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+  .container { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: 'Syne Mono', monospace; font-size: 0.7rem; letter-spacing: 0.2em;
+    color: var(--muted); text-decoration: none; text-transform: uppercase;
+    margin-bottom: 3rem; transition: color 0.2s;
+  }
+  .back-link:hover { color: var(--accent2); }
+  header { margin-bottom: 3rem; }
+  .label { font-family: 'Syne Mono', monospace; font-size: 0.7rem; letter-spacing: 0.3em; color: var(--accent2); text-transform: uppercase; margin-bottom: 0.8rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; line-height: 1.1; background: linear-gradient(135deg, #e8e8f0 30%, var(--active) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .updated { font-family: 'Syne Mono', monospace; font-size: 0.65rem; color: var(--muted); margin-top: 0.8rem; letter-spacing: 0.15em; }
+  .section {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 1.2rem;
+    padding: 2rem; margin-bottom: 1.2rem; position: relative; overflow: hidden;
+  }
+  .section::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(124,58,237,0.03) 0%, transparent 60%); pointer-events: none; }
+  .section h2 {
+    font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 1rem;
+    display: flex; align-items: center; gap: 0.6rem;
+  }
+  .section h2 .icon {
+    width: 28px; height: 28px; border-radius: 0.4rem;
+    background: rgba(124,58,237,0.15); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .section p, .section li {
+    font-size: 0.9rem; color: #b0b0c0; line-height: 1.75;
+  }
+  .section ul { padding-left: 1.2rem; margin-top: 0.5rem; }
+  .section li { margin-bottom: 0.4rem; }
+  .section p + p { margin-top: 0.8rem; }
+  .section a { color: var(--accent2); text-decoration: none; }
+  .section a:hover { text-decoration: underline; }
+  .highlight {
+    background: rgba(6,182,212,0.08); border: 1px solid rgba(6,182,212,0.2);
+    border-radius: 0.6rem; padding: 0.8rem 1rem; margin-top: 1rem;
+    font-family: 'Syne Mono', monospace; font-size: 0.75rem; color: var(--accent2);
+    line-height: 1.6;
+  }
+  .cookie-table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.8rem; }
+  .cookie-table th { text-align: left; font-family: 'Syne Mono', monospace; font-size: 0.65rem; letter-spacing: 0.15em; color: var(--muted); text-transform: uppercase; padding: 0.5rem 0.8rem; border-bottom: 1px solid var(--border); }
+  .cookie-table td { padding: 0.6rem 0.8rem; color: #b0b0c0; border-bottom: 1px solid rgba(42,42,58,0.5); vertical-align: top; line-height: 1.5; }
+  .cookie-table tr:last-child td { border-bottom: none; }
+  .badge {
+    display: inline-block; padding: 0.15rem 0.5rem; border-radius: 0.3rem;
+    font-family: 'Syne Mono', monospace; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.05em;
+  }
+  .badge-necesaria { background: rgba(5,150,105,0.15); color: #6ee7b7; }
+  .badge-analitica { background: rgba(124,58,237,0.15); color: #c4b5fd; }
+  .badge-publicidad { background: rgba(245,158,11,0.15); color: #fcd34d; }
+  footer { margin-top: 3rem; text-align: center; font-family: 'Syne Mono', monospace; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.1em; padding-bottom: 2rem; }
+  footer a { color: var(--muted); text-decoration: underline; }
+  footer a:hover { color: var(--accent2); }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <a href="app.html" class="back-link">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Volver a la app
+  </a>
+
+  <header>
+    <p class="label">Legal</p>
+    <h1>Política de Privacidad<br>y Cookies</h1>
+    <p class="updated">Última actualización: 24 de marzo de 2026</p>
+  </header>
+
+  <!-- Responsable -->
+  <div class="section">
+    <h2>
+      <span class="icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+      Responsable del tratamiento
+    </h2>
+    <p>El responsable del sitio web <strong>textoaudioo.netlify.app</strong> (en adelante, "la Web") es su titular personal, con domicilio en España.</p>
+    <p>Para cualquier consulta relacionada con esta política, puedes contactar a través del formulario de contacto o del correo indicado en la web.</p>
+  </div>
+
+  <!-- Datos recogidos -->
+  <div class="section">
+    <h2>
+      <span class="icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+      Datos que recogemos
+    </h2>
+    <p>Esta web <strong>no recoge datos personales identificables</strong> de forma directa. No hay registro de usuarios, formularios de contacto obligatorios ni procesamiento de nombres, emails o contraseñas.</p>
+    <p>Los textos que introduces en la herramienta <strong>se procesan únicamente en tu navegador</strong> y nunca se envían a nuestros servidores.</p>
+    <div class="highlight">
+      🔒 Tu texto nunca sale de tu dispositivo. Todo el procesamiento es local mediante la Web Speech API del navegador.
+    </div>
+  </div>
+
+  <!-- Cookies -->
+  <div class="section">
+    <h2>
+      <span class="icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg></span>
+      Política de cookies
+    </h2>
+    <p>Una cookie es un pequeño archivo de texto que se almacena en tu navegador cuando visitas una web. Usamos los siguientes tipos:</p>
+
+    <table class="cookie-table">
+      <thead>
+        <tr>
+          <th>Cookie</th>
+          <th>Tipo</th>
+          <th>Finalidad</th>
+          <th>Duración</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>cookieConsent</code></td>
+          <td><span class="badge badge-necesaria">Necesaria</span></td>
+          <td>Guarda tu elección sobre el consentimiento de cookies</td>
+          <td>1 año</td>
+        </tr>
+        <tr>
+          <td>Cookies de Google AdSense</td>
+          <td><span class="badge badge-publicidad">Publicidad</span></td>
+          <td>Mostrar anuncios relevantes según tus intereses. Gestionadas por Google Ireland Ltd.</td>
+          <td>Hasta 2 años</td>
+        </tr>
+        <tr>
+          <td>Cookies de Google Analytics</td>
+          <td><span class="badge badge-analitica">Analítica</span></td>
+          <td>Estadísticas anónimas de visitas (páginas vistas, tiempo en página)</td>
+          <td>Hasta 2 años</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top:1rem;">Las cookies de terceros (Google) están sujetas a la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a>.</p>
+  </div>
+
+  <!-- Gestionar consentimiento -->
+  <div class="section">
+    <h2>
+      <span class="icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+      Cómo gestionar o retirar tu consentimiento
+    </h2>
+    <p>Puedes retirar tu consentimiento en cualquier momento borrando las cookies de tu navegador o cambiando sus ajustes:</p>
+    <ul>
+      <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener">Chrome — Gestionar cookies</a></li>
+      <li><a href="https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitios-web" target="_blank" rel="noopener">Firefox — Gestionar cookies</a></li>
+      <li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari — Gestionar cookies</a></li>
+      <li><a href="https://support.microsoft.com/es-es/microsoft-edge/eliminar-cookies-en-microsoft-edge-63947406" target="_blank" rel="noopener">Edge — Gestionar cookies</a></li>
+    </ul>
+    <p>También puedes optar por no participar en la publicidad personalizada de Google en <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</p>
+  </div>
+
+  <!-- Derechos -->
+  <div class="section">
+    <h2>
+      <span class="icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+      Tus derechos (RGPD)
+    </h2>
+    <p>De acuerdo con el Reglamento General de Protección de Datos (RGPD) y la LOPDGDD, tienes los siguientes derechos:</p>
+    <ul>
+      <li><strong>Acceso</strong> — conocer qué datos tenemos sobre ti</li>
+      <li><strong>Rectificación</strong> — corregir datos inexactos</li>
+      <li><strong>Supresión</strong> — solicitar el borrado de tus datos</li>
+      <li><strong>Portabilidad</strong> — recibir tus datos en formato estructurado</li>
+      <li><strong>Oposición</strong> — oponerte al tratamiento de tus datos</li>
+    </ul>
+    <p>Puedes ejercer estos derechos contactando con nosotros. También tienes derecho a presentar una reclamación ante la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos (AEPD)</a>.</p>
+  </div>
+
+  <!-- Cambios -->
+  <div class="section">
+    <h2>
+      <span class="icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg></span>
+      Cambios en esta política
+    </h2>
+    <p>Nos reservamos el derecho a actualizar esta política para adaptarla a cambios normativos o de funcionamiento. Te recomendamos revisarla periódicamente. La fecha de la última actualización aparece al inicio del documento.</p>
+  </div>
+
+  <footer>
+    <a href="app.html">← Volver a la app</a> &nbsp;·&nbsp; © 2026 TextoAVoz &nbsp;·&nbsp; España
+  </footer>
+
+</div>
+</body>
+</html>
